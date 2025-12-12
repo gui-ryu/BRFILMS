@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>articlee</title>
+</head>
+<style>
+    .text{
+        color: bisque;
+        font-size: 100px;
+        font-family: "Copperplate Gothic", "Balthazar", fantasy;
+    
+        
+    }
+    .background{
+        background-color: rgb(24, 24, 24);
+    }
+    .imgc{
+         width: 200px;  
+    height: 300px;
+   border-radius: 5%;
+   padding: 0,5%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+    }
+    .imgc:hover {
+  transform: scale(1.1); 
+}
+
+.overlay-text {
+color: rgb(0, 0, 0);
+font-size: 100px;
+font-family:"Copperplate Gothic", "Balthazar", fantasy; ;
+text-shadow: 8px 8px 8px white;
+  position: absolute;
+  top: 130%;
+  left: 0%;
+  right: 100%;
+  align-items: flex-start;
+
+  z-index: 1;
+}
+.zoom-button {padding: 1%;
+background-color:grey;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  width: 95%;  
+    height: 650px;
+   border-radius: 5%;
+   display: inline-block;
+}
+
+.zoom-button:hover {
+  transform: scale(1.1); 
+}
+
+     .seta:hover{
+        transform: scale(1.1);
+     }
+     h1{
+         font-size: 180px;
+         color: indigo;
+         font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     }
+
+
+     .categoria {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.carrossel {
+  display: flex;
+  gap: 20px;          
+  overflow-x: auto; 
+  overflow-y: hidden;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+  white-space: nowrap;
+}
+
+.carrossel::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carrossel::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+
+
+
+
+</style>
+<body class="background">
+    
+    <center><br><br><br>
+        <h1>BRFILMS</h1>
+<br><br><br>
+
+    <div>
+  <img src="Imagens/cidade_de_deus.jpg"class="zoom-button">
+  <div class="overlay-text">CIDADE DE DEUS</div></center>
+</div>
+
+
+
+<h3 class="text">HUMOR</h3>
+  <div class="carrossel">
+  
+<img src="Imagens/minha-mãe-é-uma-peça.jpg" class="imgc">
+<img src="Imagens/se-eu-fosse-voce.jpg" class="imgc">
+    <img src="Imagens/até-que-a-sorte-nos-separe.jpg" class="imgc">
+    <img src="Imagens/ate-que-a-sorte-nos-separe-2.jpg" class="imgc">
+    <img src="Imagens/ate-que-a-sorte-nos-separe-3.webp" class="imgc">
+    <img src="Imagens/minha-mãe-é-uma-peça-2.jpg" class="imgc">
+    <img src="Imagens/minha-mãe-é-uma-peça-3.jpg" class="imgc">
+    <img src="Imagens/os-farofeiros.jpg" class="imgc">
+    <img src="Imagens/os-farofeiros-2.avif" class="imgc">
+    
+
+
+  </div>
+
+
+
+<br><br>
+<h3 class="text">ROMANCE</h3>
+  <div class="carrossel">
+
+<img src="Imagens/amor-ponto-com.jpg" class="imgc"> 
+<img src="Imagens/lisbela-e-o-prisioneiro.jpg" class="imgc">
+<img src="Imagens/o-homem-perfeito.jpg" class="imgc">
+<img src="Imagens/o-homem-que-copiava.jpg" class="imgc">
+<img src="Imagens/um-namorado-para-minha-mulher.jpg" class="imgc">
+<img src="Imagens/mato-sem-cachorro.jpg" class="imgc">
+<img src="Imagens/Qualquer-Gato-Vira-Lata.jpg" class="imgc">
+<img src="Imagens/Qualquer-Gato-Vira-Lata-2.jpg" class="imgc">
+<img src="Imagens/tudo-popstar.webp" class="imgc">
+
+</div>
+
+
+
+<br><br>
+
+<h3 class="text">TERROR</h3>
+  <div class="carrossel">
+<img src="Imagens/A-Mata-Negra.jpg" class="imgc">
+<img src="Imagens/A-Noite-Amarela.png" class="imgc">
+<img src="Imagens/morto-nao-fala.jpg" class="imgc">
+<img src="Imagens/O-Rastro.jpg" class="imgc">
+<img src="Imagens/quando-eu-era-vivo.jpg" class="imgc">
+<img src="Imagens/Medusa.jpg" class="imgc">
+<img src="Imagens/o-lobo-atras-da-porta.jpg" class="imgc">
+<img src="Imagens/o-cemiterio-das-almas-perdidas.jpg" class="imgc">
+
+</div>
+
+
+
+
+<h3 class="text">AÇÃO</h3>
+  <div class="carrossel">
+<img src="Imagens/cidade-de-Deus.jpg" class="imgc">
+<img src="Imagens/tropa-de-elite.webp" class="imgc">
+<img src="Imagens/cidade-dos-homens.jpg" class="imgc">
+<img src="Imagens/tropa-de-elite-2.jpg" class="imgc">
+<img src="Imagens/o-doutrinador.webp" class="imgc">
+<img src="Imagens/Em_nome_da_lei.jpg" class="imgc">
+<img src="Imagens/bacurau.webp" class="imgc">
+<img src="Imagens/o-roubo-da-taça.jpg" class="imgc">
+
+</div>
+
+
+
+<h3 class="text">INFANTIL</h3>
+  <div class="carrossel">
+<img src="Imagens/dpa.jpg" class="imgc">
+<img src="Imagens/dpa-2.jpg" class="imgc">
+<img src="Imagens/dpa-3.jpg" class="imgc">
+<img src="Imagens/dpa-4.jpg" class="imgc">
+<img src="Imagens/turma-da-monica-licoes.jpg" class="imgc">
+<img src="Imagens/turma-da-monica-lacos.jpg" class="imgc">
+<img src="Imagens/carrossel.webp" class="imgc">
+<img src="Imagens/carrossel-2.jpg" class="imgc">
+
+
+</div>
+
+
+
+ 
+<br><br>
+</body>
+</html>

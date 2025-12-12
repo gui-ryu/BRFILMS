@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <style>
+        body {
+            background-color: indigo;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+    .c{
+         font-size: 53px;
+         
+         font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+         background-color: bisque;
+         border-radius: 5%;
+         color: indigo
+   
+     }
+   
+     .d{
+         font-size: 53px;
+         
+         font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+         background-color: bisque;
+         border-radius: 5%;
+         color: indigo
+   
+     }
+     .e{
+         font-size: 53px;
+         
+         font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+         background-color: bisque;
+         border-radius: 5%;
+         color: indigo
+   
+     }
+     .f{
+         font-size: 53px;
+        
+         font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+         background-color: bisque;
+         border-radius: 5%;
+         color: indigo
+   
+     }
+    form {
+      background-color: indigo;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: bisque;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    </style>
+</head>
+<body>
+
+<div class="c">
+<a href="humor.html" target="articlee">HUMOR</a>
+</div>
+<br><br>
+<div class="d"><a href="romance.html" target="articlee">ROMANCE</a>
+</div>
+<br><br>
+<div class="e"><a href="terror.html" target="articlee">TERROR</a>
+</div><br><br>
+<div class="f"><a href="acao.html" target="articlee">AÇÃO</a>
+</div><br><br>
+<div class="d"><a href="infantil.html" target="articlee">INFANTIL</a>
+</div>
+<h2>Formulário de Cadastro</h2>
+  <form action="#" method="post">
+    <label for="nome">Nome completo</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="data de nascimento">Data de Nascimento</label>
+    <input type="date" id="" name="nome" required>
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="senha">Senha</label>
+    <input type="password" id="senha" required>
+
+    <label for="cpf">CPF</label>
+    <input type="text" id="cpf" name="cpf" required>
+
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone" name="telefone">
+
+    <label for="endereco">Endereço</label>
+    <input type="text" id="endereco" name="endereco">
+
+    <label for="cidade">Cidade</label>
+    <input type="text" id="cidade" name="cidade">
+
+    <label for="estado">Estado</label>
+    <select id="estado" name="estado">
+      <option value="">Selecione</option>
+      <option value="SP">São Paulo</option>
+      <option value="RJ">Rio de Janeiro</option>
+      <option value="MG">Minas Gerais</option>
+      <option value="RS">Rio Grande do Sul</option>
+    </select>
+
+    <label for="cep">CEP</label>
+    <input type="text" id="cep" name="cep">
+
+    <label for="plano">Plano</label>
+    <select id="plano" name="plano">
+      <option value="">Selecione</option>
+      <option value="base">Base</option>
+      <option value="premium">Premium</option>
+      
+    </select>
+
+    <label for="quantidade">Quantidade de Telas</label>
+    <input type="number" id="quantidade" name="quantidade" min="1" value="1">
+
+    <label for="pagamento">Forma de pagamento</label>
+    <select id="pagamento" name="pagamento">
+      <option value="">Selecione</option>
+      <option value="cartao">Cartão de Crédito</option>
+      <option value="boleto">Boleto</option>
+      <option value="pix">PIX</option>
+    </select>
+
+    <label for="observacoes">Feedback</label>
+    <textarea id="observacoes" name="observacoes" rows="3"></textarea>
+
+    <button type="submit">Finalizar Cadastro</button>
+  </form>
+
+
+   
+
+</body>
+</html>
